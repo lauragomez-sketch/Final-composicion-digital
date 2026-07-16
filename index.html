@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CG Distribuciones</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="contenedor">
+    <header class="header">
+        <h1 id="logo">CG distribuciones</h1>
+
+        <!-- Menú hamburguesa: checkbox hack -->
+       <input type="checkbox" id="menuCheck" class="menu-check-input">
+        <label for="menuCheck" class="menu-toggle">☰</label>
+
+        <nav id="navMenu">
+            <ul>
+                <li><a href="#nosotros">NOSOTROS</a></li>
+                <li><a href="#productos">PRODUCTOS</a></li>
+                <li><a href="#tienda">TIENDA</a></li>
+                <li><a href="#compras">MIS COMPRAS</a></li>
+                <li><a href="#contacto">CONTACTO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+<!-- SECCIÓN NOSOTROS -->
+    <section id="nosotros" class="seccion">
+        <h2 class="titulo-seccion"><span class="titulo-texto"><span class="letra" style="animation-delay:0.00s">N</span><span class="letra" style="animation-delay:0.08s">O</span><span class="letra" style="animation-delay:0.16s">S</span><span class="letra" style="animation-delay:0.24s">O</span><span class="letra" style="animation-delay:0.32s">T</span><span class="letra" style="animation-delay:0.40s">R</span><span class="letra" style="animation-delay:0.48s">O</span><span class="letra" style="animation-delay:0.56s">S</span></span></h2>
+        <div class="bloque-nosotros">
+            <div class="texto-nosotros">
+                <p>CG Distribuciones es una empresa familiar dedicada a la distribución de cámaras, cubiertas y repuestos para bicicletas y motos desde hace más de una década. Brindando una atención personalizada nos ocupamos de ofrecer el mejor precio y calidad a lo largo de toda la provincia de Córdoba y San Luis. Nos sentimos orgullosos de seguir siendo elegidos y recomendados por cada uno de nuestros clientes.</p>
+            </div>
+            <div class="imagen-nosotros">
+                <img src="imageneslauragomez/logocggrande.png" alt="Logo CG">
+            </div>
+        </div>
+        <article class="objetivos">
+            <h2>NUESTRO OBJETIVO</h2>
+            <p>Queremos que nuestros clientes sientan la calidad en cada producto que eligen.</p>
+        </article>
+    </section>
+
+<!-- SECCIÓN PRODUCTOS -->
+    <section id="productos" class="seccion">
+        <h2 class="titulo-seccion"><span class="titulo-texto"><span class="letra" style="animation-delay:0.00s">P</span><span class="letra" style="animation-delay:0.08s">R</span><span class="letra" style="animation-delay:0.16s">O</span><span class="letra" style="animation-delay:0.24s">D</span><span class="letra" style="animation-delay:0.32s">U</span><span class="letra" style="animation-delay:0.40s">C</span><span class="letra" style="animation-delay:0.48s">T</span><span class="letra" style="animation-delay:0.56s">O</span><span class="letra" style="animation-delay:0.64s">S</span></span></h2>
+        <div class="productos-contenidos">
+            <article class="producto">
+                <img src="imageneslauragomez/manijasbicicleta.png" alt="Manijas MTB">
+                <h3>MANIJAS MTB</h3>
+            </article>
+            <article class="producto">
+                <img src="imageneslauragomez/tacosbicicleta.png" alt="Tacos para frenos">
+                <h3>TACOS PARA FRENOS</h3>
+            </article>
+            <article class="producto">
+                <img src="imageneslauragomez/manoplaimportada.png" alt="Manoplas importadas">
+                <h3>MANOPLAS IMPORTADAS</h3>
+            </article>
+            <article class="producto">
+                <img src="imageneslauragomez/parchesvulco.png" alt="Parches Vulco">
+                <h3>PARCHES VULCO</h3>
+            </article>
+            <article class="producto">
+                <img src="imageneslauragomez/cementovipal.png" alt="Solución Vipal">
+                <h3>SOLUCIÓN VIPAL</h3>
+            </article>
+            <article class="producto">
+                <img src="imageneslauragomez/camaramoto.png" alt="Cámaras de moto">
+                <h3>CÁMARAS DE MOTO</h3>
+            </article>
+            <article class="producto">
+                <img src="imageneslauragomez/camarabicicleta.png" alt="Cámaras de bicicleta">
+                <h3>CÁMARAS DE BICICLETA</h3>
+            </article>
+            <article class="producto">
+                <img src="imageneslauragomez/cubiertamoto.png" alt="Cubiertas">
+                <h3>CUBIERTAS MOTO Y BICICLETA</h3>
+            </article>
+        </div>
+    </section>
+
+<!-- SECCIÓN TIENDA -->
+    <section id="tienda" class="seccion">
+        <h2 class="titulo-seccion"><span class="titulo-texto"><span class="letra" style="animation-delay:0.00s">T</span><span class="letra" style="animation-delay:0.08s">I</span><span class="letra" style="animation-delay:0.16s">E</span><span class="letra" style="animation-delay:0.24s">N</span><span class="letra" style="animation-delay:0.32s">D</span><span class="letra" style="animation-delay:0.40s">A</span></span></h2>
+        <p class="tienda-subtitulo">Seleccioná los productos y realizá tu pedido a CG DISTRIBUCIONES.</p>
+
+        <!-- FILTROS CSS: radios ocultos fuera del div para que el selector ~ llegue al grid -->
+        <input type="radio" name="filtro" id="f-todos" class="filtro-radio" checked>
+        <input type="radio" name="filtro" id="f-camaras-bici" class="filtro-radio">
+        <input type="radio" name="filtro" id="f-camaras-moto" class="filtro-radio">
+        <input type="radio" name="filtro" id="f-cubiertas" class="filtro-radio">
+        <input type="radio" name="filtro" id="f-repuestos" class="filtro-radio">
+
+        <div class="categorias-tienda">
+            <label for="f-todos" class="btn-categoria">TODOS</label>
+            <label for="f-camaras-bici" class="btn-categoria">CÁMARAS BICI</label>
+            <label for="f-camaras-moto" class="btn-categoria">CÁMARAS MOTO</label>
+            <label for="f-cubiertas" class="btn-categoria">CUBIERTAS</label>
+            <label for="f-repuestos" class="btn-categoria">REPUESTOS</label>
+        </div>
+
+        <div class="tienda-contenido">
+            <div class="tienda-grid" id="tiendaGrid">
+
+            <!-- CÁMARAS BICICLETA -->
+            <div class="tienda-card" data-cat="camaras-bici">
+                <img src="imageneslauragomez/camarabicicleta.png" alt="Cámara 26">
+                <div class="tienda-info">
+                    <h3>Cámara 26 x 1½ x 2 Wanda</h3>
+                    <p class="precio">$5.500</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito(this)">🛒 Agregar al carrito</button>
+                </div>
+            </div>
+            <div class="tienda-card" data-cat="camaras-bici">
+                <img src="imageneslauragomez/camarabicicleta.png" alt="Cámara 29">
+                <div class="tienda-info">
+                    <h3>Cámara 29 x 1.95 Wanda V/Auto</h3>
+                    <p class="precio">$5.100</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito(this)">🛒 Agregar al carrito</button>
+                </div>
+            </div>
+            <div class="tienda-card" data-cat="camaras-bici">
+                <img src="imageneslauragomez/camarabicicleta.png" alt="Cámara 24">
+                <div class="tienda-info">
+                    <h3>Cámara 24 x 3/4 Wanda</h3>
+                    <p class="precio">$4.850</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito(this)">🛒 Agregar al carrito</button>
+                </div>
+            </div>
+            <div class="tienda-card" data-cat="camaras-bici">
+                <img src="imageneslauragomez/camarabicicleta.png" alt="Cámara 26 1.90">
+                <div class="tienda-info">
+                    <h3>Cámara 26 x 1.90 Wanda</h3>
+                    <p class="precio">$4.600</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito(this)">🛒 Agregar al carrito</button>
+                </div>
+            </div>
+            <div class="tienda-card" data-cat="camaras-bici">
+                <img src="imageneslauragomez/camarabicicleta.png" alt="Cámara Clincher">
+                <div class="tienda-info">
+                    <h3>Cámara Clincher 700 x 23 Wanda</h3>
+                    <p class="precio">$6.100</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito(this)">🛒 Agregar al carrito</button>
+                </div>
+            </div>
+
+            <!-- CÁMARAS MOTO -->
+            <div class="tienda-card" data-cat="camaras-moto">
+                <img src="imageneslauragomez/camaramoto.png" alt="Cámara Moto 275x17">
+                <div class="tienda-info">
+                    <h3>Cámara Moto 275 x 17 GX</h3>
+                    <p class="precio">$3.300</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito(this)">🛒 Agregar al carrito</button>
+                </div>
+            </div>
+            <div class="tienda-card" data-cat="camaras-moto">
+                <img src="imageneslauragomez/camaramoto.png" alt="Cámara Moto 410x18">
+                <div class="tienda-info">
+                    <h3>Cámara Moto 410 x 18 GX</h3>
+                    <p class="precio">$4.750</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito(this)">🛒 Agregar al carrito</button>
+                </div>
+            </div>
+            <div class="tienda-card" data-cat="camaras-moto">
+                <img src="imageneslauragomez/camaramoto.png" alt="Cámara Moto 300x18">
+                <div class="tienda-info">
+                    <h3>Cámara Moto 300 x 18 GX</h3>
+                    <p class="precio">$3.400</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito(this)">🛒 Agregar al carrito</button>
+                </div>
+            </div>
+
+            <!-- CUBIERTAS -->
+            <div class="tienda-card" data-cat="cubiertas">
+                <img src="imageneslauragomez/cubiertamoto.png" alt="Cubierta Ciclomotor">
+                <div class="tienda-info">
+                    <h3>Cubierta Ciclomotor 80/100 x 14</h3>
+                    <p class="precio">$25.500</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito(this)">🛒 Agregar al carrito</button>
+                </div>
+            </div>
+            <div class="tienda-card" data-cat="cubiertas">
+                <img src="imageneslauragomez/cubiertamoto.png" alt="Cubierta 26">
+                <div class="tienda-info">
+                    <h3>Cubierta 26 x 1.95 Wanda C/Taco</h3>
+                    <p class="precio">$16.400</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito(this)">🛒 Agregar al carrito</button>
+                </div>
+            </div>
+            <div class="tienda-card" data-cat="cubiertas">
+                <img src="imageneslauragomez/cubiertamoto.png" alt="Cubierta 29">
+                <div class="tienda-info">
+                    <h3>Cubierta 29 x 2.10</h3>
+                    <p class="precio">$19.900</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito(this)">🛒 Agregar al carrito</button>
+                </div>
+            </div>
+
+            <!-- REPUESTOS -->
+            <div class="tienda-card" data-cat="repuestos">
+                <img src="imageneslauragomez/parchesvulco.png" alt="Parche FR1">
+                <div class="tienda-info">
+                    <h3>Parche FR1</h3>
+                    <p class="precio">$4.900</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito(this)">🛒 Agregar al carrito</button>
+                </div>
+            </div>
+            <div class="tienda-card" data-cat="repuestos">
+                <img src="imageneslauragomez/tacosbicicleta.png" alt="Tacos para frenos">
+                <div class="tienda-info">
+                    <h3>Tacos para frenos</h3>
+                    <p class="precio">$700 c/u</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito(this)">🛒 Agregar al carrito</button>
+                </div>
+            </div>
+            <div class="tienda-card" data-cat="repuestos">
+                <img src="imageneslauragomez/parchesvulco.png" alt="Parche FR2">
+                <div class="tienda-info">
+                    <h3>Parche FR2</h3>
+                    <p class="precio">$6.000</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito(this)">🛒 Agregar al carrito</button>
+                </div>
+            </div>
+            <div class="tienda-card" data-cat="repuestos">
+                <img src="imageneslauragomez/cementovipal.png" alt="Solución Vipal">
+                <div class="tienda-info">
+                    <h3>Solución Vipal x Pomo</h3>
+                    <p class="precio">$1.600</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito(this)">🛒 Agregar al carrito</button>
+                </div>
+            </div>
+            <div class="tienda-card" data-cat="repuestos">
+                <img src="imageneslauragomez/manijasbicicleta.png" alt="Manija MTB Aluminio">
+                <div class="tienda-info">
+                    <h3>Manija Freno V. Brake Aluminio</h3>
+                    <p class="precio">$4.500</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito(this)">🛒 Agregar al carrito</button>
+                </div>
+            </div>
+            <div class="tienda-card" data-cat="repuestos">
+                <img src="imageneslauragomez/manoplaimportada.png" alt="Puños MTB Gel">
+                <div class="tienda-info">
+                    <h3>Puños MTB Gel</h3>
+                    <p class="precio">$2.500</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito(this)">🛒 Agregar al carrito</button>
+                </div>
+            </div>
+            </div>
+
+
+            <!-- CARRITO VISIBLE EN LA TIENDA -->
+            <div id="carritoPanel" class="carrito-panel">
+                <div class="carrito-header">
+                    <h3>🛒 Tu carrito (<span id="carritoCount">0</span>)</h3>
+                </div>
+                <div id="carritoItems" class="carrito-items"></div>
+                <div class="carrito-footer">
+                    <p class="carrito-total" id="carritoTotal"></p>
+                    <button id="btnPagar" class="btn-pagar" onclick="abrirPasarela()" style="display:none">Ir a pagar →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- SECCIÓN MIS COMPRAS -->
+    <section id="compras" class="seccion">
+        <h2 class="titulo-seccion"><span class="titulo-texto"><span class="letra" style="animation-delay:0.00s">M</span><span class="letra" style="animation-delay:0.08s">I</span><span class="letra" style="animation-delay:0.16s">S</span><span class="letra" style="animation-delay:0.24s">&nbsp;</span><span class="letra" style="animation-delay:0.32s">C</span><span class="letra" style="animation-delay:0.40s">O</span><span class="letra" style="animation-delay:0.48s">M</span><span class="letra" style="animation-delay:0.56s">P</span><span class="letra" style="animation-delay:0.64s">R</span><span class="letra" style="animation-delay:0.72s">A</span><span class="letra" style="animation-delay:0.80s">S</span></span></h2>
+        <p class="tienda-subtitulo">Historial de pedidos realizados.</p>
+
+        <div class="compras-resumen">
+            <div class="dato-resumen">
+                <span class="numero">3</span>
+                <span class="texto">Pedidos</span>
+            </div>
+            <div class="dato-resumen">
+                <span class="numero">$56.700</span>
+                <span class="texto">Gastado</span>
+            </div>
+            <div class="dato-resumen">
+                <span class="numero">18/06</span>
+                <span class="texto">Última compra</span>
+            </div>
+        </div>
+
+        <div class="compras-contenedor">
+            <article class="orden-card">
+                <div class="orden-header">
+                    <div>
+                        <h3>📦 Pedido #0003</h3>
+                        <span class="orden-fecha">18/06/2026</span>
+                    </div>
+                    <span class="orden-estado pendiente">Pendiente</span>
+                </div>
+                <div class="orden-detalle">
+                    <div class="producto-linea">Cámara Moto GX <span>x3</span></div>
+                    <div class="producto-linea">Manija Freno Aluminio <span>x1</span></div>
+                </div>
+                <div class="orden-footer">
+                    <span class="orden-total">Total $14.400</span>
+                    <button class="btn-detalle">Ver detalle</button>
+                </div>
+            </article>
+
+            <article class="orden-card">
+                <div class="orden-header">
+                    <div>
+                        <h3>📦 Pedido #0002</h3>
+                        <span class="orden-fecha">05/05/2026</span>
+                    </div>
+                    <span class="orden-estado en-camino">En camino</span>
+                </div>
+                <div class="orden-detalle">
+                    <div class="producto-linea">Cubierta 29 <span>x1</span></div>
+                    <div class="producto-linea">Parche FR1 <span>x2</span></div>
+                </div>
+                <div class="orden-footer">
+                    <span class="orden-total">Total $29.700</span>
+                    <button class="btn-detalle">Ver detalle</button>
+                </div>
+            </article>
+
+            <article class="orden-card">
+                <div class="orden-header">
+                    <div>
+                        <h3>📦 Pedido #0001</h3>
+                        <span class="orden-fecha">12/03/2026</span>
+                    </div>
+                    <span class="orden-estado entregado">Entregado</span>
+                </div>
+                <div class="orden-detalle">
+                    <div class="producto-linea">Cámara Wanda <span>x2</span></div>
+                    <div class="producto-linea">Solución Vipal <span>x1</span></div>
+                </div>
+                <div class="orden-footer">
+                    <span class="orden-total">Total $12.600</span>
+                    <button class="btn-detalle">Ver detalle</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CONTACTO -->
+    <section id="contacto" class="seccion">
+        <h2 class="titulo-seccion"><span class="titulo-texto"><span class="letra" style="animation-delay:0.00s">C</span><span class="letra" style="animation-delay:0.08s">O</span><span class="letra" style="animation-delay:0.16s">N</span><span class="letra" style="animation-delay:0.24s">T</span><span class="letra" style="animation-delay:0.32s">A</span><span class="letra" style="animation-delay:0.40s">C</span><span class="letra" style="animation-delay:0.48s">T</span><span class="letra" style="animation-delay:0.56s">O</span></span></h2>
+        <div class="contacto-contenedor">
+            <div class="box-contacto">
+                <h3>UBICANOS EN:</h3>
+                <div id="mapa">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3377.1539549487898!2d-64.09499552350864!3d-32.17312293324254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95cd6edc70a52e13%3A0x6d21e8978ec71402!2sCantuta%201050%2C%20X5850%20R%C3%ADo%20Tercero%2C%20C%C3%B3rdoba!5e0!3m2!1ses!2sar!4v1777417730291!5m2!1ses!2sar" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <p class="dire">Cantuta 1050, Río Tercero. CP 5850 — Córdoba.</p>
+            </div>
+            <div class="box-contacto">
+                <h3>ESCRIBINOS</h3>
+                <form class="formulario" action="https://wa.me/5493571416557" method="get" target="_blank">
+                    <label>Nombre</label>
+                    <input type="text" name="nombre" required>
+                    <label>Correo electrónico</label>
+                    <input type="email" name="email" required>
+                    <label>Teléfono de contacto</label>
+                    <input type="tel" name="telefono" required>
+                    <label>Tu duda o consulta</label>
+                    <textarea name="text"></textarea>
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+        </div>
+        <h3 class="titulo-redes">Encontranos en:</h3>
+        <div class="cg-distribuciones-redes">
+            <a href="https://www.instagram.com/cg_distribuciones_rio3/" target="_blank">
+                <img src="imageneslauragomez/instaicono.png" alt="Instagram">
+            </a>
+            <a href="https://wa.me/5493571416557" target="_blank">
+                <img src="imageneslauragomez/whaticono.png" alt="WhatsApp">
+            </a>
+            <a href="tel:+543571416557">
+                <img src="imageneslauragomez/telefonoicono.png" alt="Llamar">
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>CG Distribuciones · Todos los derechos reservados · 2026</p>
+    </footer>
+</div>
+
+<a href="#" class="btn-arriba">
+    <img src="imageneslauragomez/botonarriba.png" alt="Volver arriba">
+</a>
+
+<!-- MODAL PASARELA SIMULADA -->
+<div class="modal-overlay" id="modalPasarela">
+    <div class="modal-contenido">
+        <button class="modal-cerrar" onclick="cerrarPasarela()">✕</button>
+
+        <!-- INDICADOR DE PASOS -->
+        <div class="pasos-indicador">
+            <div class="paso-ind activo" id="ind1">1. Datos</div>
+            <div class="paso-flecha">›</div>
+            <div class="paso-ind" id="ind2">2. Pago</div>
+            <div class="paso-flecha">›</div>
+            <div class="paso-ind" id="ind3">3. Confirmación</div>
+        </div>
+
+        <!-- PASO 1: DATOS PERSONALES -->
+        <div class="paso-contenido activo" id="paso1">
+            <h3>Datos personales</h3>
+            <div class="form-group">
+                <label>Nombre completo</label>
+                <input type="text" id="p1nombre" placeholder="Ej: María García">
+            </div>
+            <div class="form-group">
+                <label>Correo electrónico</label>
+                <input type="email" id="p1email" placeholder="correo@ejemplo.com">
+            </div>
+            <div class="form-group">
+                <label>Dirección de entrega</label>
+                <input type="text" id="p1direccion" placeholder="Calle, número, ciudad">
+            </div>
+            <div class="form-group">
+                <label>Teléfono</label>
+                <input type="tel" id="p1tel" placeholder="3571 xxxxxx">
+            </div>
+            <button class="btn-paso" onclick="irAPaso(2)">Continuar →</button>
+        </div>
+
+        <!-- PASO 2: MÉTODO DE PAGO -->
+        <div class="paso-contenido" id="paso2">
+            <h3>Método de pago</h3>
+
+            <div class="metodos-pago">
+                <label class="metodo-opcion">
+                    <input type="radio" name="metodo" value="tarjeta" checked onchange="mostrarMetodo(this.value)">
+                    <span>💳 Tarjeta de crédito / débito</span>
+                </label>
+                <label class="metodo-opcion">
+                    <input type="radio" name="metodo" value="transferencia" onchange="mostrarMetodo(this.value)">
+                    <span>🏦 Transferencia bancaria</span>
+                </label>
+            </div>
+
+            <!-- DATOS TARJETA -->
+            <div id="datosTarjeta">
+                <div class="mp-card-preview">
+                    <div class="mp-card-logo">💳</div>
+                    <div class="mp-card-number" id="prevNumero">•••• •••• •••• ••••</div>
+                    <div class="mp-card-bottom">
+                        <span id="prevNombre">NOMBRE APELLIDO</span>
+                        <span id="prevVenc">MM/AA</span>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Número de tarjeta</label>
+                    <input type="text" id="numTarjeta" placeholder="1234 5678 9012 3456" maxlength="19"
+                        oninput="formatCard(this); document.getElementById('prevNumero').textContent = this.value || '•••• •••• •••• ••••'">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Vencimiento</label>
+                        <input type="text" id="vencTarjeta" placeholder="MM/AA" maxlength="5"
+                            oninput="document.getElementById('prevVenc').textContent = this.value || 'MM/AA'">
+                    </div>
+                    <div class="form-group">
+                        <label>CVV</label>
+                        <input type="text" placeholder="123" maxlength="3">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Nombre en la tarjeta</label>
+                    <input type="text" id="nombreTarjeta" placeholder="Como aparece en la tarjeta"
+                        oninput="document.getElementById('prevNombre').textContent = this.value.toUpperCase() || 'NOMBRE APELLIDO'">
+                </div>
+            </div>
+
+            <!-- DATOS TRANSFERENCIA -->
+            <div id="datosTransferencia" style="display:none">
+                <div class="transferencia-info">
+                    <p>📋 Realizá la transferencia a la siguiente cuenta:</p>
+                    <div class="datos-cbu">
+                        <div class="dato-cbu-fila">
+                            <span>Banco</span>
+                            <strong>Banco Nación Argentina</strong>
+                        </div>
+                        <div class="dato-cbu-fila">
+                            <span>CBU</span>
+                            <strong>0110012345678901234567</strong>
+                        </div>
+                        <div class="dato-cbu-fila">
+                            <span>Alias</span>
+                            <strong>CG.DISTRIBUCIONES</strong>
+                        </div>
+                        <div class="dato-cbu-fila">
+                            <span>Titular</span>
+                            <strong>CG Distribuciones</strong>
+                        </div>
+                        <div class="dato-cbu-fila" id="montoTransf">
+                            <span>Monto</span>
+                            <strong id="montoTexto">$0</strong>
+                        </div>
+                    </div>
+                    <p class="transferencia-aviso">⚠️ Una vez realizada la transferencia, envianos el comprobante por WhatsApp al <strong>3571-416557</strong> para confirmar tu pedido.</p>
+                </div>
+            </div>
+
+            <div class="pago-seguro">🔒 Pago 100% seguro · Datos encriptados</div>
+            <div class="paso-botones">
+                <button class="btn-paso secundario" onclick="irAPaso(1)">← Volver</button>
+                <button class="btn-paso" onclick="irAPaso(3)">Confirmar pedido →</button>
+            </div>
+        </div>
+
+        <!-- PASO 3: CONFIRMACIÓN -->
+        <div class="paso-contenido" id="paso3">
+            <div class="confirmacion-icono">✅</div>
+            <h3>¡Pedido confirmado!</h3>
+            <p class="confirmacion-texto">Tu pedido fue registrado con éxito. Desde CG Distribuciones nos comunicaremos con vos a la brevedad para coordinar la entrega. ¡Que tengas un excelente día!</p>
+            <div class="resumen-orden" id="resumenOrden"></div>
+            <button class="btn-paso" onclick="finalizarCompra()">Volver a la tienda</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Parallax sutil en el fondo del header: se mueve más lento que el scroll
+    const headerParallax = document.querySelector('.header');
+    let tickingParallax = false;
+
+    function actualizarParallax() {
+        const desplazamiento = window.scrollY * 0.4; // 40% de la velocidad del scroll
+        headerParallax.style.backgroundPositionY = `calc(50% + ${desplazamiento}px)`;
+        tickingParallax = false;
+    }
+
+    window.addEventListener('scroll', () => {
+        if (!tickingParallax) {
+            requestAnimationFrame(actualizarParallax);
+            tickingParallax = true;
+        }
+    }, { passive: true });
+</script>
+
+<script>
+    let carrito = [];
+
+    function agregarAlCarrito(btn) {
+        const card = btn.closest('.tienda-card');
+        const nombre = card.querySelector('h3').textContent;
+        const precioTexto = card.querySelector('.precio').textContent;
+        const precio = parseInt(precioTexto.replace(/[^0-9]/g, '')) || 0;
+
+        const existente = carrito.find(i => i.nombre === nombre);
+        if (existente) {
+            existente.cantidad++;
+        } else {
+            carrito.push({ nombre, precio, cantidad: 1 });
+        }
+
+        renderCarrito();
+
+        btn.textContent = '✔ Agregado';
+        btn.style.background = '#29a36a';
+        setTimeout(() => {
+            btn.textContent = '🛒 Agregar al carrito';
+            btn.style.background = '';
+        }, 1200);
+    }
+
+    function renderCarrito() {
+        const items = document.getElementById('carritoItems');
+        const total = document.getElementById('carritoTotal');
+        const count = document.getElementById('carritoCount');
+        const btnPagar = document.getElementById('btnPagar');
+
+        count.textContent = carrito.reduce((a, i) => a + i.cantidad, 0);
+
+        if (carrito.length === 0) {
+            items.innerHTML = '<p class="carrito-vacio">Tu carrito está vacío.</p>';
+            total.textContent = '';
+            btnPagar.style.display = 'none';
+            return;
+        }
+
+        items.innerHTML = carrito.map((item, i) => `
+            <div class="carrito-item">
+                <div class="carrito-item-info">
+                    <span class="carrito-nombre">${item.nombre}</span>
+                    <span class="carrito-subtotal">$${(item.precio * item.cantidad).toLocaleString('es-AR')}</span>
+                </div>
+                <div class="carrito-item-controles">
+                    <button onclick="cambiarCantidad(${i}, -1)">−</button>
+                    <span>${item.cantidad}</span>
+                    <button onclick="cambiarCantidad(${i}, 1)">+</button>
+                    <button class="btn-quitar" onclick="quitarItem(${i})">🗑</button>
+                </div>
+            </div>
+        `).join('');
+
+        const suma = carrito.reduce((acc, i) => acc + i.precio * i.cantidad, 0);
+        total.textContent = 'Total: $' + suma.toLocaleString('es-AR');
+        btnPagar.style.display = 'block';
+    }
+
+    function cambiarCantidad(i, delta) {
+        carrito[i].cantidad += delta;
+        if (carrito[i].cantidad <= 0) carrito.splice(i, 1);
+        renderCarrito();
+    }
+
+    function quitarItem(i) {
+        carrito.splice(i, 1);
+        renderCarrito();
+    }
+
+    // ── PASARELA ──
+    function abrirPasarela() {
+        document.getElementById('modalPasarela').style.display = 'flex';
+        irAPaso(1);
+        // Actualizar monto en transferencia
+        const suma = carrito.reduce((acc, i) => acc + i.precio * i.cantidad, 0);
+        document.getElementById('montoTexto').textContent = '$' + suma.toLocaleString('es-AR');
+    }
+
+    function cerrarPasarela() {
+        document.getElementById('modalPasarela').style.display = 'none';
+    }
+
+    function irAPaso(n) {
+        [1, 2, 3].forEach(i => {
+            document.getElementById('paso' + i).classList.toggle('activo', i === n);
+            document.getElementById('ind' + i).classList.toggle('activo', i === n);
+        });
+        if (n === 3) generarResumen();
+    }
+
+    function mostrarMetodo(val) {
+        document.getElementById('datosTarjeta').style.display = val === 'tarjeta' ? 'block' : 'none';
+        document.getElementById('datosTransferencia').style.display = val === 'transferencia' ? 'block' : 'none';
+    }
+
+    function formatCard(input) {
+        let v = input.value.replace(/\D/g, '').substring(0, 16);
+        input.value = v.replace(/(.{4})/g, '$1 ').trim();
+    }
+
+    function generarResumen() {
+        const nombre = document.getElementById('p1nombre').value || 'Cliente';
+        const dir = document.getElementById('p1direccion').value || 'A confirmar';
+        const metodo = document.querySelector('input[name="metodo"]:checked').value;
+        const metodoTexto = metodo === 'tarjeta' ? '💳 Tarjeta' : '🏦 Transferencia';
+        const suma = carrito.reduce((acc, i) => acc + i.precio * i.cantidad, 0);
+        const itemsHtml = carrito.map(i =>
+            `<li>${i.cantidad}x ${i.nombre} — $${(i.precio * i.cantidad).toLocaleString('es-AR')}</li>`
+        ).join('');
+        document.getElementById('resumenOrden').innerHTML = `
+            <p><strong>Cliente:</strong> ${nombre}</p>
+            <p><strong>Dirección:</strong> ${dir}</p>
+            <p><strong>Método de pago:</strong> ${metodoTexto}</p>
+            <ul>${itemsHtml}</ul>
+            <p class="orden-total"><strong>Total: $${suma.toLocaleString('es-AR')}</strong></p>
+        `;
+    }
+
+    function finalizarCompra() {
+        carrito = [];
+        renderCarrito();
+        cerrarPasarela();
+        document.getElementById('tienda').scrollIntoView({ behavior: 'smooth' });
+    }
+</script>
+
+</body>
+</html>
